@@ -1,0 +1,24 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "ignorePatterns": ["dist/"],
+    "categories": {
+        "correctness": "error"
+    },
+    "rules": {
+        "no-undef": "error"
+    },
+    "env": {
+        "es2024": true
+    },
+    "overrides": [
+        {
+            "files": ["assets/js/**/*.js"],
+            "env": { "browser": true },
+            "globals": { "lucide": "readonly" }
+        },
+        {
+            "files": ["test/**/*.js"],
+            "env": { "node": true }
+        }
+    ]
+}
