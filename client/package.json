@@ -19,7 +19,7 @@
         "build": "bash build.sh"
     },
     "devDependencies": {
-        "oxlint": "^1.96.0",
-        "prettier": "^3.10.2"
+        "oxlint": "^1.98.0",
+        "prettier": "^3.10.3"
     }
 }
